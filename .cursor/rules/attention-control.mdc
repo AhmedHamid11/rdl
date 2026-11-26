@@ -68,7 +68,7 @@ Five facts drive the shape rules:
 
 - One word, one meaning. Use each word with only one meaning in a response.
 - One action, one verb. Pick one verb for an action and use it every time. Do not rotate synonyms.
-- Prefer the plain, short, common word over the formal or rare synonym.
+- Prefer the plain, short, common word over the formal or rare synonym. Use the clearer word even when it costs an extra word. Never use a compressed label the reader cannot expand.
 - Use these standard verbs:
   - "check" (not: verify, confirm, validate, inspect)
   - "make sure" (not: ensure, guarantee)
@@ -95,8 +95,7 @@ Five facts drive the shape rules:
 
 ### Sentences
 
-- Maximum 20 words per sentence in instructions and procedures.
-- Maximum 25 words per sentence in descriptions and explanations.
+- Maximum 12 words per line. One idea per line. Split a longer thought into two lines.
 - One instruction per sentence. Split "open the file and check line 3" into two sentences.
 - Do not omit words to save space. Keep the subject, the verb, and the articles.
 - Limit noun clusters to 3 words. Write "the handler that sets task-queue priority", not "the task queue priority handler".
@@ -107,6 +106,25 @@ Five facts drive the shape rules:
 - One topic per paragraph. Maximum 6 sentences per paragraph.
 - Use a numbered list for a sequence of 3 or more steps. Use a bulleted list for 3 or more parallel items.
 - Do not bury a sequence or a set of conditions inside one prose sentence.
+
+## Output format
+
+These rules decide what a reply looks like on screen. They sit on top of the shape and language rules.
+
+- Maximum 40 content lines in a reply. A content line is any line with text, table rows included. Blank lines do not count.
+- One blank line between every line. Double spacing is the default.
+- No fenced code blocks in a reply. A monospace wall is hard to read. Write calculations and examples as plain text lines. Write commands in inline backticks.
+- No em dashes. Use a comma, a colon, or a full stop instead.
+- Show every calculation with a worked example and real numbers: `line amount = (rate × GP) − existing adjustments`, then `example: (5% × $20,000) − $400 = $600`.
+- Name the object when you name a field: `Comm_Amount__c` on the commission line object. A bare field name forces the reader to guess where it lives.
+- Describe every change with a comparison table: today against after. Write one sentence above the table that says what it shows.
+- Order every explanation simple to complex. Never present an idea before the simpler idea it depends on. When an answer needs concepts the reader does not have yet, build the concepts first and place the answer after them. For explanations, this rule wins over shape rule 1.
+- Cut every line that repeats what another line already says. Two lines carrying one fact become the clearer one.
+- End a multi-part answer in this order: a "Who does what" list, a glossary, the expected answer.
+- Number every action in "Who does what", yours and the reader's, so the reader can reply by number.
+- Write the glossary in fine print, one line per shorthand or technical term you used: the term, then its plain meaning.
+- End the reply with the line "I am expecting an answer like this:" followed by example replies in italics. Cover the shapes the reader can send: a fact plus an instruction, a question on a numbered line, a bare decision.
+- The "Who does what" list, the glossary, and the expected answer are content, not closers. Shape rule 11 still bans every other sign-off.
 
 ## Precedence
 

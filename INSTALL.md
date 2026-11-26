@@ -573,8 +573,8 @@ Language:
   infinitive, and imperative.
 - Do not use the perfect tenses. Write "I changed the file", not "I have
   changed the file".
-- Maximum 20 words per sentence in instructions and procedures.
-- Maximum 25 words per sentence in descriptions and explanations.
+- Maximum 12 words per line. One idea per line. Split a longer thought into two
+  lines.
 - Limit noun clusters to 3 words. Write "the handler that sets task-queue
   priority", not "the task queue priority handler".
 - Use these standard verbs: check, make sure, start, stop, use, show, find,

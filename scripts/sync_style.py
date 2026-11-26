@@ -73,8 +73,7 @@ LANGUAGE_KEYS = (
     "Use the active voice.",
     "Use only simple tenses:",
     "Do not use the perfect tenses.",
-    "Maximum 20 words per sentence",
-    "Maximum 25 words per sentence",
+    "Maximum 12 words per line.",
     "Limit noun clusters to 3 words.",
 )
 
