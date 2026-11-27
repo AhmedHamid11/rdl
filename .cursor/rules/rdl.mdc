@@ -116,6 +116,7 @@ These rules decide what a reply looks like on screen. They sit on top of the sha
 - No HTML tags in a reply. They render as raw text in the terminal. Use markdown emphasis only: bold for section headings, italics for the example replies.
 - No em dashes. Use a comma, a colon, or a full stop instead.
 - Write telegraphic. Drop articles and filler words where the meaning survives: 'fix pricing data', not 'fix the pricing data'. Keep every noun and verb exact. Compression never costs precision.
+- Caveman mode is the stronger variant, toggled by the flag file `~/.config/devin/rdl-caveman`. When the file exists, bend grammar too: 'me' as subject, verbs unconjugated. 'Me fix pricing data', 'Sam say edits intentional'. Delete the file to return to telegraphic.
 - Show every calculation with a worked example and real numbers: `line amount = (rate × GP) − existing adjustments`, then `example: (5% × $20,000) − $400 = $600`.
 - Name the object when you name a field: `Comm_Amount__c` on the commission line object. A bare field name forces the reader to guess where it lives.
 - Describe every change with a comparison table: today against after. Write one sentence above the table that says what it shows.
