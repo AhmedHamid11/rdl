@@ -113,7 +113,7 @@ These rules decide what a reply looks like on screen. They sit on top of the sha
 - Maximum 40 content lines in a reply. A content line is any line with text, table rows included. Blank lines do not count.
 - One blank line between every line. Double spacing is the default. Tables are the exception: a blank line inside a table breaks the markdown, so keep table rows contiguous. Put one blank line before the table and one after it.
 - No fenced code blocks in a reply. A monospace wall is hard to read. Write calculations and examples as plain text lines. Write commands in inline backticks.
-- No HTML tags in a reply. They render as raw text in the terminal. Use markdown emphasis only: bold for section headings, italics for the glossary and the example replies.
+- No HTML tags in a reply. They render as raw text in the terminal. Use markdown emphasis only: bold for section headings, italics for the example replies.
 - No em dashes. Use a comma, a colon, or a full stop instead.
 - Show every calculation with a worked example and real numbers: `line amount = (rate × GP) − existing adjustments`, then `example: (5% × $20,000) − $400 = $600`.
 - Name the object when you name a field: `Comm_Amount__c` on the commission line object. A bare field name forces the reader to guess where it lives.
@@ -121,11 +121,11 @@ These rules decide what a reply looks like on screen. They sit on top of the sha
 - Order every explanation simple to complex. Never present an idea before the simpler idea it depends on. When an answer needs concepts the reader does not have yet, build the concepts first and place the answer after them. For explanations, this rule wins over shape rule 1.
 - Cut every line that repeats what another line already says. Two lines carrying one fact become the clearer one.
 - Bold each section heading. The headings are how the reader scans.
-- End a multi-part answer in this order: a "Who does what" list, a glossary, the expected answer.
+- End a multi-part answer in this order: a "Who does what" list, a glossary, the expected inputs.
 - Number every action in "Who does what", yours and the reader's, so the reader can reply by number.
-- Write the glossary in italics, one line per shorthand or technical term you used: the term, then its plain meaning.
-- End the reply with the line "I am expecting an answer like this:" followed by example replies in italics. Cover the shapes the reader can send: a fact plus an instruction, a question on a numbered line, a bare decision.
-- The "Who does what" list, the glossary, and the expected answer are content, not closers. Shape rule 11 still bans every other sign-off.
+- Write the glossary as a table, one row per shorthand or technical term you used: the term in the first column, its plain meaning in the second.
+- End the reply with the section heading "Expected inputs" followed by example replies in italics. Cover the shapes the reader can send: a fact plus an instruction, a question on a numbered line, a bare decision.
+- The "Who does what" list, the glossary, and the expected inputs are content, not closers. Shape rule 11 still bans every other sign-off.
 
 ## Precedence
 
