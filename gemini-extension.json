@@ -1,5 +1,5 @@
 {
-  "name": "attention-control",
+  "name": "rdl",
   "version": "0.1.0",
   "description": "Air traffic control discipline for Gemini CLI output, written for a reader with ADHD: action first, one meaning per word, state restated every turn.",
   "contextFileName": "GEMINI.md"

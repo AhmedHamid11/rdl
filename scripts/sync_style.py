@@ -34,8 +34,8 @@ GENERATED_BY = (
 )
 
 SKILL_FRONTMATTER = """---
-name: attention-control
-description: 'Shape output for a reader with ADHD, then write each sentence in controlled English: action first, one word one meaning, active voice, simple tenses, state restated every turn. Invoke with /attention-control; stays on until "stop attention control".'
+name: rdl
+description: 'Shape output for a reader with ADHD, then write each sentence in controlled English: action first, one word one meaning, active voice, simple tenses, state restated every turn. Invoke with /rdl; stays on until "stop rdl".'
 disable-model-invocation: true
 license: MIT
 metadata:
@@ -49,7 +49,7 @@ metadata:
 SKILL_INVOCATION = """## Invocation
 
 These rules stay on for the rest of the session. Turn them off only when the
-reader says "stop attention control" or "normal mode". Confirm in one line, then
+reader says "stop rdl" or "normal mode". Confirm in one line, then
 return to your default style.
 """
 
@@ -110,9 +110,9 @@ def build_cursor_rule(body: str) -> str:
 
 
 TARGETS = {
-    Path("skills/attention-control/SKILL.md"): build_skill,
-    Path(".cursor/skills/attention-control/SKILL.md"): build_skill,
-    Path(".cursor/rules/attention-control.mdc"): build_cursor_rule,
+    Path("skills/rdl/SKILL.md"): build_skill,
+    Path(".cursor/skills/rdl/SKILL.md"): build_skill,
+    Path(".cursor/rules/rdl.mdc"): build_cursor_rule,
 }
 
 # Two files, one text. Tools split on the file name, so the guide lives twice.

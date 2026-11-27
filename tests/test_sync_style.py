@@ -109,8 +109,8 @@ class SyncStyleTest(unittest.TestCase):
         self.assertIn("scripts/sync_style.py", root)
 
     def test_skill_copy_and_cursor_skill_copy_are_identical(self):
-        skill = (ROOT / "skills/attention-control/SKILL.md").read_text(encoding="utf-8")
-        cursor = (ROOT / ".cursor/skills/attention-control/SKILL.md").read_text(encoding="utf-8")
+        skill = (ROOT / "skills/rdl/SKILL.md").read_text(encoding="utf-8")
+        cursor = (ROOT / ".cursor/skills/rdl/SKILL.md").read_text(encoding="utf-8")
 
         self.assertEqual(skill, cursor)
 

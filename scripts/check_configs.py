@@ -29,9 +29,9 @@ JSON_FILES = (
     "evals/runners.example.json",
 )
 
-TOML_FILES = ("skills/attention-control/agents/gemini.toml",)
+TOML_FILES = ("skills/rdl/agents/gemini.toml",)
 
-YAML_FILES = ("skills/attention-control/agents/openai.yaml",)
+YAML_FILES = ("skills/rdl/agents/openai.yaml",)
 
 
 def load_yaml() -> Callable[[Any], Any]:

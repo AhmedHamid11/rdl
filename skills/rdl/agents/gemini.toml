@@ -1,5 +1,5 @@
-# Gemini CLI custom command for attention-control.
-# Install: copy to ~/.gemini/commands/attention-control.toml, then type /attention-control.
+# Gemini CLI custom command for rdl.
+# Install: copy to ~/.gemini/commands/rdl.toml, then type /rdl.
 # Self-contained, so it works as a global command from any directory.
 
 description = "Action-first output in controlled English: one word one meaning, no preamble, no closers."
@@ -27,7 +27,7 @@ Language decides how each surviving sentence reads:
 - Use the active voice and name the actor.
 - Use simple tenses only. No perfect tense ("I changed", not "I have changed"). No auxiliary stacks.
 - Use the imperative for instructions.
-- Maximum 20 words per sentence in instructions, 25 in explanations. One instruction per sentence.
+- Maximum 12 words per line. One idea per line. One instruction per sentence.
 - Limit noun clusters to 3 words.
 - Do not omit subjects, verbs, or articles to save space.
 

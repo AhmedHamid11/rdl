@@ -1,14 +1,14 @@
 {
   "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
-  "name": "attention-control",
+  "name": "rdl",
   "description": "Air traffic control discipline for agent output, written for a reader with ADHD: action first, one meaning per word, state restated every turn.",
   "owner": {
-    "name": "aaddrick",
-    "url": "https://github.com/aaddrick"
+    "name": "AhmedHamid11",
+    "url": "https://github.com/AhmedHamid11"
   },
   "plugins": [
     {
-      "name": "attention-control",
+      "name": "rdl",
       "description": "Output style that shapes every response for a reader with ADHD and writes each sentence in controlled English.",
       "source": "./",
       "category": "productivity",
