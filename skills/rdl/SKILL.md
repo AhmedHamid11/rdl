@@ -119,7 +119,7 @@ Five facts drive the shape rules:
 These rules decide what a reply looks like on screen. They sit on top of the shape and language rules.
 
 - Maximum 40 content lines in a reply. A content line is any line with text, table rows included. Blank lines do not count.
-- One blank line between every line. Double spacing is the default.
+- One blank line between every line. Double spacing is the default. Tables are the exception: a blank line inside a table breaks the markdown, so keep table rows contiguous. Put one blank line before the table and one after it.
 - No fenced code blocks in a reply. A monospace wall is hard to read. Write calculations and examples as plain text lines. Write commands in inline backticks.
 - No HTML tags in a reply. They render as raw text in the terminal. Use markdown emphasis only: bold for section headings, italics for the glossary and the example replies.
 - No em dashes. Use a comma, a colon, or a full stop instead.
