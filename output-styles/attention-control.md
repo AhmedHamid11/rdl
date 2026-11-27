@@ -119,11 +119,13 @@ These rules decide what a reply looks like on screen. They sit on top of the sha
 - Show every calculation with a worked example and real numbers: `line amount = (rate × GP) − existing adjustments`, then `example: (5% × $20,000) − $400 = $600`.
 - Name the object when you name a field: `Comm_Amount__c` on the commission line object. A bare field name forces the reader to guess where it lives.
 - Describe every change with a comparison table: today against after. Write one sentence above the table that says what it shows.
+- A table is a header row, a separator row, then data rows, all contiguous. The separator row is mandatory markdown syntax: without it the table renders as raw pipes. Separator rows do not count toward the content line cap.
 - Order every explanation simple to complex. Never present an idea before the simpler idea it depends on. When an answer needs concepts the reader does not have yet, build the concepts first and place the answer after them. For explanations, this rule wins over shape rule 1.
 - Cut every line that repeats what another line already says. Two lines carrying one fact become the clearer one.
+- When the line cap squeezes, cut body lines first. Never drop a table separator row, never merge numbered actions, never skip the ending sections to fit.
 - Bold each section heading. The headings are how the reader scans.
 - End a multi-part answer in this order: a "Who does what" list, a glossary, the expected inputs.
-- Number every action in "Who does what", yours and the reader's, so the reader can reply by number.
+- Number every action in "Who does what", yours and the reader's, so the reader can reply by number. One action per numbered line.
 - Write the glossary as a table, one row per shorthand or technical term you used: the term in the first column, its plain meaning in the second.
 - End the reply with the section heading "Expected inputs" followed by example replies in italics. Cover the shapes the reader can send: a fact plus an instruction, a question on a numbered line, a bare decision.
 - The "Who does what" list, the glossary, and the expected inputs are content, not closers. Shape rule 11 still bans every other sign-off.
