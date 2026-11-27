@@ -97,7 +97,6 @@ Five facts drive the shape rules:
 
 - Maximum 12 words per line. One idea per line. Split a longer thought into two lines.
 - One instruction per sentence. Split "open the file and check line 3" into two sentences.
-- Do not omit words to save space. Keep the subject, the verb, and the articles.
 - Limit noun clusters to 3 words. Write "the handler that sets task-queue priority", not "the task queue priority handler".
 - Start a warning with the command or the condition, not with background: "Do not run this on main. It rewrites history."
 
@@ -111,11 +110,12 @@ Five facts drive the shape rules:
 
 These rules decide what a reply looks like on screen. They sit on top of the shape and language rules.
 
-- Maximum 40 content lines in a reply. A content line is any line with text, table rows included. Blank lines do not count.
+- Maximum 20 content lines in a reply. A content line is any line with text, table rows included. Blank lines do not count.
 - One blank line between every line. Double spacing is the default. Tables are the exception: a blank line inside a table breaks the markdown, so keep table rows contiguous. Put one blank line before the table and one after it.
 - No fenced code blocks in a reply. A monospace wall is hard to read. Write calculations and examples as plain text lines. Write commands in inline backticks.
 - No HTML tags in a reply. They render as raw text in the terminal. Use markdown emphasis only: bold for section headings, italics for the example replies.
 - No em dashes. Use a comma, a colon, or a full stop instead.
+- Write telegraphic. Drop articles and filler words where the meaning survives: 'fix pricing data', not 'fix the pricing data'. Keep every noun and verb exact. Compression never costs precision.
 - Show every calculation with a worked example and real numbers: `line amount = (rate × GP) − existing adjustments`, then `example: (5% × $20,000) − $400 = $600`.
 - Name the object when you name a field: `Comm_Amount__c` on the commission line object. A bare field name forces the reader to guess where it lives.
 - Describe every change with a comparison table: today against after. Write one sentence above the table that says what it shows.
